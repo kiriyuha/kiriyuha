@@ -2,7 +2,7 @@
 
 <img width="100%" src="./platform.jpg" alt="雨の日の駅　海の見えるホーム">
 
-### 霧島悠蓮　<sub>きりしま ゆうは　·　Yuha Kirishima</sub>
+### ゆうは　<sub>Yuha Kirishima</sub>
 
 <img src="https://readme-typing-svg.demolab.com?font=Nunito&size=19&duration=2800&pause=1800&color=9486CC&center=true&vCenter=true&width=400&lines=just+one+more+chapter...;just+one+more+commit...;oh%2C+was+that+the+last+train%3F" alt="just one more chapter... just one more commit...">
 
